@@ -3,8 +3,8 @@
 An end-to-end machine learning web application that predicts used-car selling prices in **PKR** from real Pakistani market listings, shows typical error bounds, and explains which features drive each car's price.
 
 - **GitHub Repository:** https://github.com/oyeefariiii/pakwheels-price-estimator
-- **Live Web App:** *(Update after Vercel deployment)*
-- **Live API:** *(Update after Render deployment)*
+- **Live Web App:** https://pakwheels-price-estimator-mu.vercel.app
+- **Live API:** https://pakwheels-price-api.onrender.com
 
 ---
 

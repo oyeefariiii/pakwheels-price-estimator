@@ -28,4 +28,4 @@ Buying or selling a used car in Pakistan often relies on guesswork because price
 - [x] Cross-validated hyperparameter search (`backend/train.py` → 5-fold `RandomizedSearchCV`)
 - [x] Final evaluation on a held-out 20% test set (`backend/train.py` → `test_metrics`: MAE `524,818 PKR`, RMSE `1,361,312 PKR`, R² `0.9216`)
 - [x] Public GitHub repository (`https://github.com/oyeefariiii/pakwheels-price-estimator`)
-- [ ] Live deployed web app (Backend on Render + Frontend on Vercel) — *in progress*
+- [x] Live deployed web app (Frontend: `https://pakwheels-price-estimator-mu.vercel.app` | Backend API: `https://pakwheels-price-api.onrender.com`)
