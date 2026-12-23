@@ -13,7 +13,9 @@ frontend/dist/
 .env.local
 .env.*.local
 
-# OS / Editor
+# OS / Editor / Personal Notes
 .DS_Store
 Thumbs.db
 .vscode/
+personal_notes/
+~$*

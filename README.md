@@ -69,8 +69,7 @@ All preprocessing and modeling live inside one scikit-learn `Pipeline` (`backend
 │   ├── src/api.js              # API client and PKR formatters
 │   └── src/components/         # PriceResult, FeatureImportanceChart, ModelSummary
 ├── render.yaml                 # Render backend deployment blueprint
-├── SUBMISSION.md               # University portal submission summary & checklist
-└── VIVA_NOTES.md               # Simple explanations + 20 viva Q&As
+└── README.md                   # Project overview and local setup instructions
 ```
 
 ---
