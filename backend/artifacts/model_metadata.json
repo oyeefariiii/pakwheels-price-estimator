@@ -1,0 +1,541 @@
+{
+  "dataset": {
+    "name": "PakWheels Used Cars Dataset (2026)",
+    "source_url": "https://github.com/usamabhatti1998/pakistan_used_cars",
+    "scraped_date": "2026-09-28",
+    "currency": "PKR",
+    "condition_substitute": {
+      "requested_field": "condition",
+      "used_field": "transmission",
+      "reason": "The PakWheels 2026 dataset does not contain a vehicle condition grade. Instead of synthesizing fake condition values, we use transmission (Automatic / Manual), an authentic attribute present in every listing."
+    }
+  },
+  "cleaning": {
+    "raw_rows": 10589,
+    "clean_rows": 10415,
+    "total_removed": 174,
+    "removed_breakdown": {
+      "missing_required_fields": 0,
+      "exact_duplicates": 19,
+      "impossible_years_outside_1985_2026": 36,
+      "extreme_prices_outside_200k_50m_pkr": 48,
+      "impossible_mileage_gt_500k_or_lt_100_pre2025": 71
+    },
+    "retained_missing_imputed_in_pipeline": {
+      "mileage_km": 93,
+      "fuel_type": 10
+    }
+  },
+  "split": {
+    "train_rows": 8332,
+    "test_rows": 2083,
+    "test_size": 0.2,
+    "random_state": 42
+  },
+  "selected_model": "Gradient Boosting",
+  "model_comparisons": [
+    {
+      "name": "Dummy Baseline",
+      "cv_mae_pkr": 2652589.65,
+      "cv_rmse_pkr": 5120275.95,
+      "cv_r2": -0.0654,
+      "best_params": {
+        "strategy": "median"
+      }
+    },
+    {
+      "name": "Ridge Regression",
+      "cv_mae_pkr": 605183.5,
+      "cv_rmse_pkr": 1634004.71,
+      "cv_r2": 0.8907,
+      "best_params": {
+        "alpha": 0.05,
+        "min_frequency": 5
+      }
+    },
+    {
+      "name": "Random Forest",
+      "cv_mae_pkr": 632029.13,
+      "cv_rmse_pkr": 1870490.59,
+      "cv_r2": 0.8576,
+      "best_params": {
+        "n_estimators": 120,
+        "min_samples_leaf": 2,
+        "max_features": 1.0,
+        "max_depth": 18,
+        "min_frequency": 5
+      }
+    },
+    {
+      "name": "Gradient Boosting",
+      "cv_mae_pkr": 580576.58,
+      "cv_rmse_pkr": 1752075.57,
+      "cv_r2": 0.8752,
+      "best_params": {
+        "subsample": 0.8,
+        "n_estimators": 400,
+        "min_samples_leaf": 5,
+        "max_depth": 6,
+        "learning_rate": 0.08,
+        "min_frequency": 10
+      }
+    }
+  ],
+  "test_metrics": {
+    "mae_pkr": 524817.76,
+    "rmse_pkr": 1361311.68,
+    "r2": 0.9216
+  },
+  "feature_importance": [
+    {
+      "feature": "model",
+      "label": "Car Model",
+      "importance_r2_drop": 0.6981,
+      "importance_std": 0.0517,
+      "relative_pct": 37.8
+    },
+    {
+      "feature": "year",
+      "label": "Model Year",
+      "importance_r2_drop": 0.4514,
+      "importance_std": 0.0206,
+      "relative_pct": 24.4
+    },
+    {
+      "feature": "brand",
+      "label": "Brand",
+      "importance_r2_drop": 0.3397,
+      "importance_std": 0.0358,
+      "relative_pct": 18.4
+    },
+    {
+      "feature": "transmission",
+      "label": "Transmission",
+      "importance_r2_drop": 0.2267,
+      "importance_std": 0.0353,
+      "relative_pct": 12.3
+    },
+    {
+      "feature": "fuel_type",
+      "label": "Fuel Type",
+      "importance_r2_drop": 0.0957,
+      "importance_std": 0.0074,
+      "relative_pct": 5.2
+    },
+    {
+      "feature": "mileage_km",
+      "label": "Mileage (km)",
+      "importance_r2_drop": 0.0357,
+      "importance_std": 0.0046,
+      "relative_pct": 1.9
+    }
+  ],
+  "options": {
+    "brands": [
+      "Audi",
+      "BAIC",
+      "BMW",
+      "BYD",
+      "Changan",
+      "Chery",
+      "Chevrolet",
+      "DFSK",
+      "Daihatsu",
+      "Deepal",
+      "FAW",
+      "Ford",
+      "Haval",
+      "Honda",
+      "Hyundai",
+      "Isuzu",
+      "JAC",
+      "Jaecoo",
+      "Jeep",
+      "Jetour",
+      "KIA",
+      "Land Rover",
+      "Lexus",
+      "MG",
+      "Mazda",
+      "Mercedes Benz",
+      "Mitsubishi",
+      "Nissan",
+      "Peugeot",
+      "Porsche",
+      "Prince",
+      "Proton",
+      "Subaru",
+      "Suzuki",
+      "Tank",
+      "Toyota",
+      "United"
+    ],
+    "models_by_brand": {
+      "Audi": [
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A8",
+        "Q7",
+        "e-tron"
+      ],
+      "BAIC": [
+        "BJ40"
+      ],
+      "BMW": [
+        "2 Series",
+        "3 Series",
+        "5 Series",
+        "7 Series",
+        "X1",
+        "X5",
+        "i4",
+        "iX3"
+      ],
+      "BYD": [
+        "Atto",
+        "Seal",
+        "Sealion",
+        "Shark"
+      ],
+      "Changan": [
+        "Alsvin",
+        "Kalam",
+        "Karvaan",
+        "M9",
+        "Oshan"
+      ],
+      "Chery": [
+        "QQ",
+        "Tiggo"
+      ],
+      "Chevrolet": [
+        "Caprice",
+        "Exclusive",
+        "Joy",
+        "Optra",
+        "Spark"
+      ],
+      "DFSK": [
+        "Convoy",
+        "Glory"
+      ],
+      "Daihatsu": [
+        "Atrai",
+        "Boon",
+        "Cast",
+        "Charade",
+        "Charmant",
+        "Copen",
+        "Cuore",
+        "Esse",
+        "Hijet",
+        "Mira",
+        "Mira Custom",
+        "Move",
+        "Rocky",
+        "Sonica",
+        "Storia",
+        "Taft",
+        "Tanto",
+        "Terios",
+        "Thor",
+        "Wake"
+      ],
+      "Deepal": [
+        "S05",
+        "S07"
+      ],
+      "FAW": [
+        "Carrier",
+        "V2",
+        "X-PV"
+      ],
+      "Ford": [
+        "F"
+      ],
+      "Haval": [
+        "H6",
+        "Jolion"
+      ],
+      "Honda": [
+        "Accord",
+        "Acty",
+        "Airwave",
+        "BR-V",
+        "CR-V",
+        "CR-Z",
+        "City",
+        "Civic",
+        "Cross",
+        "Fit",
+        "Freed",
+        "Grace",
+        "HR-V",
+        "Insight",
+        "Life",
+        "N",
+        "N-Van",
+        "Shuttle",
+        "Spike",
+        "Stream",
+        "Vezel",
+        "Z"
+      ],
+      "Hyundai": [
+        "Elantra",
+        "Excel",
+        "Palisade",
+        "Santa",
+        "Santro",
+        "Shehzore",
+        "Sonata",
+        "Tucson"
+      ],
+      "Isuzu": [
+        "D-Max"
+      ],
+      "JAC": [
+        "T9",
+        "X200"
+      ],
+      "Jaecoo": [
+        "J5",
+        "J6",
+        "J7"
+      ],
+      "Jeep": [
+        "CJ",
+        "Cherokee",
+        "Gladiator",
+        "M",
+        "Renegade",
+        "Wrangler"
+      ],
+      "Jetour": [
+        "Dashing",
+        "T2",
+        "X70"
+      ],
+      "KIA": [
+        "Carnival",
+        "Classic",
+        "EV5",
+        "Picanto",
+        "Pride",
+        "Rio",
+        "Sorento",
+        "Spectra",
+        "Sportage",
+        "Stonic"
+      ],
+      "Land Rover": [
+        "Defender",
+        "Range Rover"
+      ],
+      "Lexus": [
+        "LX",
+        "RX Series"
+      ],
+      "MG": [
+        "4",
+        "HS",
+        "ZS"
+      ],
+      "Mazda": [
+        "Axela",
+        "Carol",
+        "Flair",
+        "RX8",
+        "Scrum"
+      ],
+      "Mercedes Benz": [
+        "C Class",
+        "CLA Class",
+        "CLS Class",
+        "E Class",
+        "EQC",
+        "G Class",
+        "GLA Class",
+        "GLB Class",
+        "GLS Class",
+        "M Class",
+        "S Class",
+        "SLK Class"
+      ],
+      "Mitsubishi": [
+        "EK",
+        "Ek",
+        "Galant",
+        "I",
+        "L200",
+        "Lancer",
+        "Minica",
+        "Minicab",
+        "Mirage",
+        "Pajero",
+        "eK"
+      ],
+      "Nissan": [
+        "AD",
+        "Ariya",
+        "Clipper",
+        "Dayz",
+        "Juke",
+        "Kicks",
+        "Kix",
+        "Leaf",
+        "March",
+        "Moco",
+        "Note",
+        "Otti",
+        "Patrol",
+        "Pino",
+        "Roox",
+        "Sakura",
+        "Serena",
+        "Sunny",
+        "Wingroad",
+        "X"
+      ],
+      "Peugeot": [
+        "2008"
+      ],
+      "Porsche": [
+        "Cayenne",
+        "Taycan"
+      ],
+      "Prince": [
+        "K07",
+        "Pearl"
+      ],
+      "Proton": [
+        "Saga",
+        "Wira",
+        "X70"
+      ],
+      "Subaru": [
+        "Pleo",
+        "Stella"
+      ],
+      "Suzuki": [
+        "APV",
+        "Alto",
+        "Alto Lapin",
+        "Baleno",
+        "Bolan",
+        "Carry",
+        "Cervo",
+        "Ciaz",
+        "Cultus",
+        "Every",
+        "Every Wagon",
+        "FX",
+        "Fronx",
+        "Hustler",
+        "Jimny",
+        "Kei",
+        "Khyber",
+        "Liana",
+        "MR",
+        "Margalla",
+        "Mehran",
+        "Palette",
+        "Potohar",
+        "Ravi",
+        "Spacia",
+        "Swift",
+        "Vitara",
+        "Wagon R",
+        "Xbee"
+      ],
+      "Tank": [
+        "500"
+      ],
+      "Toyota": [
+        "4",
+        "Allion",
+        "Alphard",
+        "Aqua",
+        "Auris",
+        "Aygo",
+        "Belta",
+        "C-HR",
+        "Camry",
+        "Coaster",
+        "Corolla",
+        "Corolla Cross",
+        "Corolla Fielder",
+        "Corona",
+        "Crown",
+        "Duet",
+        "Dyna",
+        "Estima",
+        "Fj",
+        "Fortuner",
+        "Gaia",
+        "Harrier",
+        "Hiace",
+        "Hilux",
+        "ISIS",
+        "IST",
+        "Kluger",
+        "Land Cruiser",
+        "Mark",
+        "Noah",
+        "Passo",
+        "Pixis",
+        "Platz",
+        "Porte",
+        "Prado",
+        "Premio",
+        "Prius",
+        "Probox",
+        "Ractis",
+        "Raize",
+        "Rav4",
+        "Roomy",
+        "Rush",
+        "Sienta",
+        "Surf",
+        "Tank",
+        "Town",
+        "Tundra",
+        "Vitz",
+        "Voxy",
+        "Wish",
+        "Yaris",
+        "bZ4X",
+        "iQ"
+      ],
+      "United": [
+        "Bravo"
+      ]
+    },
+    "fuel_types": [
+      "Petrol",
+      "Hybrid",
+      "Diesel",
+      "PHEV",
+      "Electric",
+      "CNG",
+      "LPG"
+    ],
+    "transmissions": [
+      "Automatic",
+      "Manual"
+    ],
+    "year_min": 1985,
+    "year_max": 2026,
+    "mileage_min": 0,
+    "mileage_max": 500000
+  },
+  "artifact_size_mb": 0.48,
+  "versions": {
+    "scikit_learn": "1.10.0",
+    "pandas": "3.1.1",
+    "numpy": "2.5.5",
+    "joblib": "1.6.0"
+  }
+}
