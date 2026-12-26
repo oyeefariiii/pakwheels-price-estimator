@@ -26,6 +26,9 @@ An end-to-end machine learning web application that predicts used-car selling pr
 
 `93` missing `mileage_km` values and `10` missing `fuel_type` values are intentionally kept and imputed inside the scikit-learn `Pipeline`.
 
+### Valid Fuel & Transmission Combinations
+To prevent unrealistic selections (such as picking `Hybrid` for a model that has no hybrid variant), `/options` returns valid `(fuel_type, transmission)` pairs per brand and model extracted directly from the cleaned dataset. A combination is treated as valid only if it appears at least **3 times** (filtering out 71 one-off mis-tagged listings). If a rare model has fewer than 3 listings for any pair, its observed combinations are kept so every model stays selectable. Both the React UI and `/predict` enforce these pairings.
+
 ---
 
 ## Machine Learning Pipeline

@@ -21,6 +21,34 @@ function MoonIcon() {
   );
 }
 
+function syncSelectionsForModel(optsData, nextBrand, nextModel, currentFuel, currentTransmission) {
+  const combos = optsData?.valid_combinations?.[nextBrand]?.[nextModel] || [];
+  if (!nextModel || combos.length === 0) {
+    return { fuelType: "", transmission: "" };
+  }
+
+  const validFuels = [...new Set(combos.map((c) => c.fuel_type))];
+  const nextFuel =
+    validFuels.length === 1
+      ? validFuels[0]
+      : validFuels.includes(currentFuel)
+        ? currentFuel
+        : "";
+
+  const matchingTrans = nextFuel
+    ? combos.filter((c) => c.fuel_type === nextFuel).map((c) => c.transmission)
+    : [...new Set(combos.map((c) => c.transmission))];
+
+  const nextTransmission =
+    matchingTrans.length === 1
+      ? matchingTrans[0]
+      : matchingTrans.includes(currentTransmission)
+        ? currentTransmission
+        : "";
+
+  return { fuelType: nextFuel, transmission: nextTransmission };
+}
+
 export default function App() {
   const [darkMode, setDarkMode] = useState(() => {
     const saved = localStorage.getItem("theme");
@@ -67,8 +95,11 @@ export default function App() {
         const defaultBrand = opts.brands.includes("Toyota") ? "Toyota" : opts.brands[0];
         const brandModels = opts.models_by_brand[defaultBrand] || [];
         const defaultModel = brandModels.includes("Corolla") ? "Corolla" : brandModels[0] || "";
+        const synced = syncSelectionsForModel(opts, defaultBrand, defaultModel, fuelType, transmission);
         setBrand(defaultBrand);
         setModel(defaultModel);
+        setFuelType(synced.fuelType);
+        setTransmission(synced.transmission);
       } catch (err) {
         if (active) setBootError(err.message);
       } finally {
@@ -82,11 +113,45 @@ export default function App() {
   }, []);
 
   const availableModels = options?.models_by_brand?.[brand] || [];
+  const controlsLocked = bootLoading || !options || !model;
+  const modelCombos = options?.valid_combinations?.[brand]?.[model] || [];
+  const validFuelsForModel = new Set(modelCombos.map((c) => c.fuel_type));
+  const validTransForSelection = new Set(
+    (fuelType ? modelCombos.filter((c) => c.fuel_type === fuelType) : modelCombos).map(
+      (c) => c.transmission
+    )
+  );
 
   function handleBrandChange(nextBrand) {
     setBrand(nextBrand);
     const nextModels = options?.models_by_brand?.[nextBrand] || [];
-    setModel(nextModels[0] || "");
+    const nextModel = nextModels[0] || "";
+    setModel(nextModel);
+    const synced = syncSelectionsForModel(options, nextBrand, nextModel, fuelType, transmission);
+    setFuelType(synced.fuelType);
+    setTransmission(synced.transmission);
+    setPredictError("");
+  }
+
+  function handleModelChange(nextModel) {
+    setModel(nextModel);
+    const synced = syncSelectionsForModel(options, brand, nextModel, fuelType, transmission);
+    setFuelType(synced.fuelType);
+    setTransmission(synced.transmission);
+    setPredictError("");
+  }
+
+  function handleFuelSelect(nextFuel) {
+    setFuelType(nextFuel);
+    const matchingTrans = modelCombos
+      .filter((c) => c.fuel_type === nextFuel)
+      .map((c) => c.transmission);
+    if (matchingTrans.length === 1) {
+      setTransmission(matchingTrans[0]);
+    } else if (!matchingTrans.includes(transmission)) {
+      setTransmission("");
+    }
+    setPredictError("");
   }
 
   function handleMileageChange(rawValue) {
@@ -120,6 +185,10 @@ export default function App() {
 
     if (!brand || !model) {
       setPredictError("Please select both a car brand and model.");
+      return;
+    }
+    if (!fuelType || !transmission) {
+      setPredictError("Please select an available fuel type and transmission for this model.");
       return;
     }
     if (!Number.isInteger(numericYear) || numericYear < 1985 || numericYear > 2026) {
@@ -249,7 +318,7 @@ export default function App() {
                     id="model-select"
                     value={model}
                     disabled={bootLoading || availableModels.length === 0}
-                    onChange={(e) => setModel(e.target.value)}
+                    onChange={(e) => handleModelChange(e.target.value)}
                     className="mt-1.5 w-full rounded-xl border border-zinc-300 bg-white px-3.5 py-2.5 text-sm text-zinc-900 transition focus:border-emerald-500 focus:outline-none focus:ring-2 focus:ring-emerald-500/20 disabled:opacity-50 dark:border-zinc-700 dark:bg-zinc-950 dark:text-zinc-100"
                   >
                     {(availableModels.length > 0 ? availableModels : [model]).map((item) => (
@@ -316,24 +385,34 @@ export default function App() {
                 </div>
               </div>
 
-              <fieldset className="mt-6">
-                <legend className="text-xs font-medium text-zinc-700 dark:text-zinc-300">
-                  Fuel Type
-                </legend>
+              <fieldset className="mt-6" disabled={controlsLocked}>
+                <div className="flex flex-wrap items-baseline justify-between gap-2">
+                  <legend className="text-xs font-medium text-zinc-700 dark:text-zinc-300">
+                    Fuel Type
+                  </legend>
+                  <span className="text-[11px] text-zinc-400 dark:text-zinc-500">
+                    {controlsLocked ? "Select a model first" : "Unavailable options: Not available for this model"}
+                  </span>
+                </div>
                 <div className="mt-2 flex flex-wrap gap-2">
                   {(options?.fuel_types || ["Petrol", "Hybrid", "Diesel", "PHEV", "Electric", "CNG", "LPG"]).map(
                     (fuel) => {
-                      const active = fuelType === fuel;
+                      const available = !controlsLocked && validFuelsForModel.has(fuel);
+                      const active = available && fuelType === fuel;
                       return (
                         <button
                           key={fuel}
                           type="button"
+                          disabled={!available}
+                          title={!available ? "Not available for this model" : undefined}
                           aria-pressed={active}
-                          onClick={() => setFuelType(fuel)}
+                          onClick={() => handleFuelSelect(fuel)}
                           className={`rounded-xl border px-3.5 py-2 text-xs font-medium transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 ${
-                            active
-                              ? "border-emerald-600 bg-emerald-600 text-white dark:border-emerald-500 dark:bg-emerald-500 dark:text-zinc-950"
-                              : "border-zinc-200 bg-white text-zinc-700 hover:border-zinc-300 hover:bg-zinc-50 dark:border-zinc-700 dark:bg-zinc-950 dark:text-zinc-300 dark:hover:border-zinc-600"
+                            !available
+                              ? "cursor-not-allowed border-zinc-200 bg-zinc-100 text-zinc-400 opacity-50 dark:border-zinc-800 dark:bg-zinc-900/50 dark:text-zinc-600"
+                              : active
+                                ? "border-emerald-600 bg-emerald-600 text-white dark:border-emerald-500 dark:bg-emerald-500 dark:text-zinc-950"
+                                : "border-zinc-200 bg-white text-zinc-700 hover:border-zinc-300 hover:bg-zinc-50 dark:border-zinc-700 dark:bg-zinc-950 dark:text-zinc-300 dark:hover:border-zinc-600"
                           }`}
                         >
                           {fuel}
@@ -344,7 +423,7 @@ export default function App() {
                 </div>
               </fieldset>
 
-              <fieldset className="mt-6">
+              <fieldset className="mt-6" disabled={controlsLocked}>
                 <div className="flex flex-wrap items-baseline justify-between gap-2">
                   <legend className="text-xs font-medium text-zinc-700 dark:text-zinc-300">
                     Transmission
@@ -355,17 +434,25 @@ export default function App() {
                 </div>
                 <div className="mt-2 grid grid-cols-2 gap-3">
                   {(options?.transmissions || ["Automatic", "Manual"]).map((item) => {
-                    const active = transmission === item;
+                    const available = !controlsLocked && validTransForSelection.has(item);
+                    const active = available && transmission === item;
                     return (
                       <button
                         key={item}
                         type="button"
+                        disabled={!available}
+                        title={!available ? "Not available for this model" : undefined}
                         aria-pressed={active}
-                        onClick={() => setTransmission(item)}
+                        onClick={() => {
+                          setTransmission(item);
+                          setPredictError("");
+                        }}
                         className={`rounded-xl border px-4 py-2.5 text-sm font-medium transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 ${
-                          active
-                            ? "border-emerald-600 bg-emerald-600 text-white dark:border-emerald-500 dark:bg-emerald-500 dark:text-zinc-950"
-                            : "border-zinc-200 bg-white text-zinc-700 hover:border-zinc-300 hover:bg-zinc-50 dark:border-zinc-700 dark:bg-zinc-950 dark:text-zinc-300 dark:hover:border-zinc-600"
+                          !available
+                            ? "cursor-not-allowed border-zinc-200 bg-zinc-100 text-zinc-400 opacity-50 dark:border-zinc-800 dark:bg-zinc-900/50 dark:text-zinc-600"
+                            : active
+                              ? "border-emerald-600 bg-emerald-600 text-white dark:border-emerald-500 dark:bg-emerald-500 dark:text-zinc-950"
+                              : "border-zinc-200 bg-white text-zinc-700 hover:border-zinc-300 hover:bg-zinc-50 dark:border-zinc-700 dark:bg-zinc-950 dark:text-zinc-300 dark:hover:border-zinc-600"
                         }`}
                       >
                         {item}

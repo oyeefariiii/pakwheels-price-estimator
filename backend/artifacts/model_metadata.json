@@ -526,6 +526,2020 @@
       "Automatic",
       "Manual"
     ],
+    "valid_combinations": {
+      "Audi": {
+        "A3": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "A4": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "A5": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "A6": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "A8": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Q7": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "e-tron": [
+          {
+            "fuel_type": "Electric",
+            "transmission": "Automatic"
+          }
+        ]
+      },
+      "BAIC": {
+        "BJ40": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ]
+      },
+      "BMW": {
+        "2 Series": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "3 Series": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "5 Series": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "7 Series": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "X1": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "X5": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Diesel",
+            "transmission": "Automatic"
+          }
+        ],
+        "i4": [
+          {
+            "fuel_type": "Electric",
+            "transmission": "Automatic"
+          }
+        ],
+        "iX3": [
+          {
+            "fuel_type": "Electric",
+            "transmission": "Automatic"
+          }
+        ]
+      },
+      "BYD": {
+        "Atto": [
+          {
+            "fuel_type": "Electric",
+            "transmission": "Automatic"
+          }
+        ],
+        "Seal": [
+          {
+            "fuel_type": "Electric",
+            "transmission": "Automatic"
+          }
+        ],
+        "Sealion": [
+          {
+            "fuel_type": "Electric",
+            "transmission": "Automatic"
+          }
+        ],
+        "Shark": [
+          {
+            "fuel_type": "PHEV",
+            "transmission": "Automatic"
+          }
+        ]
+      },
+      "Changan": {
+        "Alsvin": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          }
+        ],
+        "Kalam": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          }
+        ],
+        "Karvaan": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          }
+        ],
+        "M9": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          }
+        ],
+        "Oshan": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ]
+      },
+      "Chery": {
+        "QQ": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Tiggo": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "PHEV",
+            "transmission": "Automatic"
+          }
+        ]
+      },
+      "Chevrolet": {
+        "Caprice": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Exclusive": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          }
+        ],
+        "Joy": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          }
+        ],
+        "Optra": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "CNG",
+            "transmission": "Manual"
+          }
+        ],
+        "Spark": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ]
+      },
+      "DFSK": {
+        "Convoy": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          }
+        ],
+        "Glory": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ]
+      },
+      "Daihatsu": {
+        "Atrai": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Boon": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Cast": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Charade": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          }
+        ],
+        "Charmant": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Copen": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Cuore": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          }
+        ],
+        "Esse": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Hijet": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Mira": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Mira Custom": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Move": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Rocky": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Sonica": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Storia": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Taft": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Tanto": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Terios": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          }
+        ],
+        "Thor": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Wake": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ]
+      },
+      "Deepal": {
+        "S05": [
+          {
+            "fuel_type": "PHEV",
+            "transmission": "Automatic"
+          }
+        ],
+        "S07": [
+          {
+            "fuel_type": "Electric",
+            "transmission": "Automatic"
+          }
+        ]
+      },
+      "FAW": {
+        "Carrier": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          }
+        ],
+        "V2": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          }
+        ],
+        "X-PV": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          }
+        ]
+      },
+      "Ford": {
+        "F": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ]
+      },
+      "Haval": {
+        "H6": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Hybrid",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "PHEV",
+            "transmission": "Automatic"
+          }
+        ],
+        "Jolion": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Hybrid",
+            "transmission": "Automatic"
+          }
+        ]
+      },
+      "Honda": {
+        "Accord": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          }
+        ],
+        "Acty": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Airwave": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "BR-V": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          }
+        ],
+        "CR-V": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "CR-Z": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          },
+          {
+            "fuel_type": "Hybrid",
+            "transmission": "Automatic"
+          }
+        ],
+        "City": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          }
+        ],
+        "Civic": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          },
+          {
+            "fuel_type": "Hybrid",
+            "transmission": "Automatic"
+          }
+        ],
+        "Cross": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Fit": [
+          {
+            "fuel_type": "Hybrid",
+            "transmission": "Automatic"
+          }
+        ],
+        "Freed": [
+          {
+            "fuel_type": "Hybrid",
+            "transmission": "Automatic"
+          }
+        ],
+        "Grace": [
+          {
+            "fuel_type": "Hybrid",
+            "transmission": "Automatic"
+          }
+        ],
+        "HR-V": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Hybrid",
+            "transmission": "Automatic"
+          }
+        ],
+        "Insight": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Hybrid",
+            "transmission": "Automatic"
+          }
+        ],
+        "Life": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "N": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "N-Van": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Shuttle": [
+          {
+            "fuel_type": "Hybrid",
+            "transmission": "Automatic"
+          }
+        ],
+        "Spike": [
+          {
+            "fuel_type": "Hybrid",
+            "transmission": "Automatic"
+          }
+        ],
+        "Stream": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Vezel": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Hybrid",
+            "transmission": "Automatic"
+          }
+        ],
+        "Z": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          }
+        ]
+      },
+      "Hyundai": {
+        "Elantra": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Hybrid",
+            "transmission": "Automatic"
+          }
+        ],
+        "Excel": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          }
+        ],
+        "Palisade": [
+          {
+            "fuel_type": "Hybrid",
+            "transmission": "Automatic"
+          }
+        ],
+        "Santa": [
+          {
+            "fuel_type": "Hybrid",
+            "transmission": "Automatic"
+          }
+        ],
+        "Santro": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          }
+        ],
+        "Shehzore": [
+          {
+            "fuel_type": "Diesel",
+            "transmission": "Manual"
+          }
+        ],
+        "Sonata": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Tucson": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Hybrid",
+            "transmission": "Automatic"
+          }
+        ]
+      },
+      "Isuzu": {
+        "D-Max": [
+          {
+            "fuel_type": "Diesel",
+            "transmission": "Automatic"
+          }
+        ]
+      },
+      "JAC": {
+        "T9": [
+          {
+            "fuel_type": "Diesel",
+            "transmission": "Automatic"
+          }
+        ],
+        "X200": [
+          {
+            "fuel_type": "Diesel",
+            "transmission": "Manual"
+          }
+        ]
+      },
+      "Jaecoo": {
+        "J5": [
+          {
+            "fuel_type": "Hybrid",
+            "transmission": "Automatic"
+          }
+        ],
+        "J6": [
+          {
+            "fuel_type": "Electric",
+            "transmission": "Automatic"
+          }
+        ],
+        "J7": [
+          {
+            "fuel_type": "PHEV",
+            "transmission": "Automatic"
+          }
+        ]
+      },
+      "Jeep": {
+        "CJ": [
+          {
+            "fuel_type": "Diesel",
+            "transmission": "Manual"
+          }
+        ],
+        "Cherokee": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Gladiator": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "M": [
+          {
+            "fuel_type": "Diesel",
+            "transmission": "Manual"
+          }
+        ],
+        "Renegade": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Wrangler": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ]
+      },
+      "Jetour": {
+        "Dashing": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "T2": [
+          {
+            "fuel_type": "PHEV",
+            "transmission": "Automatic"
+          }
+        ],
+        "X70": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ]
+      },
+      "KIA": {
+        "Carnival": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Classic": [
+          {
+            "fuel_type": "CNG",
+            "transmission": "Manual"
+          }
+        ],
+        "EV5": [
+          {
+            "fuel_type": "Electric",
+            "transmission": "Automatic"
+          }
+        ],
+        "Picanto": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          }
+        ],
+        "Pride": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          }
+        ],
+        "Rio": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Sorento": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Spectra": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          }
+        ],
+        "Sportage": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Hybrid",
+            "transmission": "Automatic"
+          }
+        ],
+        "Stonic": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ]
+      },
+      "Land Rover": {
+        "Defender": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Diesel",
+            "transmission": "Manual"
+          }
+        ],
+        "Range Rover": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ]
+      },
+      "Lexus": {
+        "LX": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "RX Series": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Hybrid",
+            "transmission": "Automatic"
+          }
+        ]
+      },
+      "MG": {
+        "4": [
+          {
+            "fuel_type": "Electric",
+            "transmission": "Automatic"
+          }
+        ],
+        "HS": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Hybrid",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "PHEV",
+            "transmission": "Automatic"
+          }
+        ],
+        "ZS": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Hybrid",
+            "transmission": "Automatic"
+          }
+        ]
+      },
+      "Mazda": {
+        "Axela": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Carol": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Flair": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "RX8": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          }
+        ],
+        "Scrum": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ]
+      },
+      "Mercedes Benz": {
+        "C Class": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          }
+        ],
+        "CLA Class": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "CLS Class": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "E Class": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "EQC": [
+          {
+            "fuel_type": "Electric",
+            "transmission": "Automatic"
+          }
+        ],
+        "G Class": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "GLA Class": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "GLB Class": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "GLS Class": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "M Class": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Diesel",
+            "transmission": "Manual"
+          }
+        ],
+        "S Class": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "SLK Class": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          }
+        ]
+      },
+      "Mitsubishi": {
+        "EK": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Ek": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Galant": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          }
+        ],
+        "I": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "L200": [
+          {
+            "fuel_type": "Diesel",
+            "transmission": "Manual"
+          }
+        ],
+        "Lancer": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          }
+        ],
+        "Minica": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Minicab": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Mirage": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Pajero": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          },
+          {
+            "fuel_type": "Diesel",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Diesel",
+            "transmission": "Manual"
+          }
+        ],
+        "eK": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ]
+      },
+      "Nissan": {
+        "AD": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Ariya": [
+          {
+            "fuel_type": "Electric",
+            "transmission": "Automatic"
+          }
+        ],
+        "Clipper": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Dayz": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Hybrid",
+            "transmission": "Automatic"
+          }
+        ],
+        "Juke": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Kicks": [
+          {
+            "fuel_type": "Hybrid",
+            "transmission": "Automatic"
+          }
+        ],
+        "Kix": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Leaf": [
+          {
+            "fuel_type": "Electric",
+            "transmission": "Automatic"
+          }
+        ],
+        "March": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          }
+        ],
+        "Moco": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Note": [
+          {
+            "fuel_type": "Hybrid",
+            "transmission": "Automatic"
+          }
+        ],
+        "Otti": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Patrol": [
+          {
+            "fuel_type": "Diesel",
+            "transmission": "Manual"
+          }
+        ],
+        "Pino": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Roox": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Hybrid",
+            "transmission": "Automatic"
+          }
+        ],
+        "Sakura": [
+          {
+            "fuel_type": "Electric",
+            "transmission": "Automatic"
+          }
+        ],
+        "Serena": [
+          {
+            "fuel_type": "Hybrid",
+            "transmission": "Automatic"
+          }
+        ],
+        "Sunny": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          },
+          {
+            "fuel_type": "CNG",
+            "transmission": "Manual"
+          }
+        ],
+        "Wingroad": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "X": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Hybrid",
+            "transmission": "Automatic"
+          }
+        ]
+      },
+      "Peugeot": {
+        "2008": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ]
+      },
+      "Porsche": {
+        "Cayenne": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Hybrid",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "PHEV",
+            "transmission": "Automatic"
+          }
+        ],
+        "Taycan": [
+          {
+            "fuel_type": "Electric",
+            "transmission": "Automatic"
+          }
+        ]
+      },
+      "Prince": {
+        "K07": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          }
+        ],
+        "Pearl": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          }
+        ]
+      },
+      "Proton": {
+        "Saga": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Wira": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          }
+        ],
+        "X70": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ]
+      },
+      "Subaru": {
+        "Pleo": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          }
+        ],
+        "Stella": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ]
+      },
+      "Suzuki": {
+        "APV": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          }
+        ],
+        "Alto": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          },
+          {
+            "fuel_type": "Hybrid",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "CNG",
+            "transmission": "Manual"
+          }
+        ],
+        "Alto Lapin": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Baleno": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          }
+        ],
+        "Bolan": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          }
+        ],
+        "Carry": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          }
+        ],
+        "Cervo": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Ciaz": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Cultus": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          }
+        ],
+        "Every": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          }
+        ],
+        "Every Wagon": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "FX": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          }
+        ],
+        "Fronx": [
+          {
+            "fuel_type": "Hybrid",
+            "transmission": "Automatic"
+          }
+        ],
+        "Hustler": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Hybrid",
+            "transmission": "Automatic"
+          }
+        ],
+        "Jimny": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          }
+        ],
+        "Kei": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Khyber": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          },
+          {
+            "fuel_type": "CNG",
+            "transmission": "Manual"
+          }
+        ],
+        "Liana": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          }
+        ],
+        "MR": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Margalla": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          }
+        ],
+        "Mehran": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          },
+          {
+            "fuel_type": "CNG",
+            "transmission": "Manual"
+          },
+          {
+            "fuel_type": "LPG",
+            "transmission": "Manual"
+          }
+        ],
+        "Palette": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Potohar": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          }
+        ],
+        "Ravi": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          }
+        ],
+        "Spacia": [
+          {
+            "fuel_type": "Hybrid",
+            "transmission": "Automatic"
+          }
+        ],
+        "Swift": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          }
+        ],
+        "Vitara": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Wagon R": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          },
+          {
+            "fuel_type": "Hybrid",
+            "transmission": "Automatic"
+          }
+        ],
+        "Xbee": [
+          {
+            "fuel_type": "Hybrid",
+            "transmission": "Automatic"
+          }
+        ]
+      },
+      "Tank": {
+        "500": [
+          {
+            "fuel_type": "Hybrid",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "PHEV",
+            "transmission": "Automatic"
+          }
+        ]
+      },
+      "Toyota": {
+        "4": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Allion": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Alphard": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Aqua": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Hybrid",
+            "transmission": "Automatic"
+          }
+        ],
+        "Auris": [
+          {
+            "fuel_type": "Hybrid",
+            "transmission": "Automatic"
+          }
+        ],
+        "Aygo": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          }
+        ],
+        "Belta": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "C-HR": [
+          {
+            "fuel_type": "Hybrid",
+            "transmission": "Automatic"
+          }
+        ],
+        "Camry": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Hybrid",
+            "transmission": "Automatic"
+          }
+        ],
+        "Coaster": [
+          {
+            "fuel_type": "Diesel",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Diesel",
+            "transmission": "Manual"
+          }
+        ],
+        "Corolla": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          },
+          {
+            "fuel_type": "Hybrid",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Diesel",
+            "transmission": "Manual"
+          }
+        ],
+        "Corolla Cross": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Hybrid",
+            "transmission": "Automatic"
+          }
+        ],
+        "Corolla Fielder": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Hybrid",
+            "transmission": "Automatic"
+          }
+        ],
+        "Corona": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          }
+        ],
+        "Crown": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Hybrid",
+            "transmission": "Automatic"
+          }
+        ],
+        "Duet": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          }
+        ],
+        "Dyna": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          },
+          {
+            "fuel_type": "Diesel",
+            "transmission": "Manual"
+          }
+        ],
+        "Estima": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Hybrid",
+            "transmission": "Automatic"
+          }
+        ],
+        "Fj": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Fortuner": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Diesel",
+            "transmission": "Automatic"
+          }
+        ],
+        "Gaia": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Harrier": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Hybrid",
+            "transmission": "Automatic"
+          }
+        ],
+        "Hiace": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Hilux": [
+          {
+            "fuel_type": "Diesel",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Diesel",
+            "transmission": "Manual"
+          }
+        ],
+        "ISIS": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "IST": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Kluger": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Land Cruiser": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Diesel",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Diesel",
+            "transmission": "Manual"
+          }
+        ],
+        "Mark": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Noah": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          },
+          {
+            "fuel_type": "Hybrid",
+            "transmission": "Automatic"
+          }
+        ],
+        "Passo": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Pixis": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Platz": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Porte": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Prado": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Diesel",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Diesel",
+            "transmission": "Manual"
+          }
+        ],
+        "Premio": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Prius": [
+          {
+            "fuel_type": "Hybrid",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "PHEV",
+            "transmission": "Automatic"
+          }
+        ],
+        "Probox": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Ractis": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Raize": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Hybrid",
+            "transmission": "Automatic"
+          }
+        ],
+        "Rav4": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Roomy": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Rush": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Sienta": [
+          {
+            "fuel_type": "Hybrid",
+            "transmission": "Automatic"
+          }
+        ],
+        "Surf": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Diesel",
+            "transmission": "Automatic"
+          }
+        ],
+        "Tank": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Town": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Tundra": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Vitz": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          }
+        ],
+        "Voxy": [
+          {
+            "fuel_type": "Hybrid",
+            "transmission": "Automatic"
+          }
+        ],
+        "Wish": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ],
+        "Yaris": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          },
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          },
+          {
+            "fuel_type": "Hybrid",
+            "transmission": "Automatic"
+          }
+        ],
+        "bZ4X": [
+          {
+            "fuel_type": "Electric",
+            "transmission": "Automatic"
+          }
+        ],
+        "iQ": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Automatic"
+          }
+        ]
+      },
+      "United": {
+        "Bravo": [
+          {
+            "fuel_type": "Petrol",
+            "transmission": "Manual"
+          }
+        ]
+      }
+    },
     "year_min": 1985,
     "year_max": 2026,
     "mileage_min": 0,

@@ -135,10 +135,34 @@ def insights():
     }
 
 
+def validate_model_combination(metadata: dict, payload: PredictionRequest) -> None:
+    """Reject fuel + transmission pairs that never occur for a known brand and model."""
+    combos = (
+        metadata.get("options", {})
+        .get("valid_combinations", {})
+        .get(payload.brand, {})
+        .get(payload.model)
+    )
+    if not combos:
+        return
+
+    chosen = {"fuel_type": payload.fuel_type, "transmission": payload.transmission}
+    if chosen not in combos:
+        allowed = ", ".join(f"{item['fuel_type']} ({item['transmission']})" for item in combos)
+        raise HTTPException(
+            status_code=422,
+            detail=(
+                f"{payload.fuel_type} with {payload.transmission} is not available for "
+                f"{payload.brand} {payload.model}. Valid options: {allowed}."
+            ),
+        )
+
+
 @app.post("/predict")
 def predict(payload: PredictionRequest):
     pipeline = app.state.pipeline
     metadata = app.state.metadata
+    validate_model_combination(metadata, payload)
 
     features = pd.DataFrame(
         [

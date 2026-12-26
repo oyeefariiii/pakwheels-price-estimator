@@ -24,6 +24,8 @@ def test_options_endpoint():
         assert "Corolla" in body["models_by_brand"]["Toyota"]
         assert "Petrol" in body["fuel_types"]
         assert body["transmissions"] == ["Automatic", "Manual"]
+        assert "valid_combinations" in body
+        assert {"fuel_type": "Hybrid", "transmission": "Automatic"} in body["valid_combinations"]["Toyota"]["Prius"]
 
 
 def test_insights_endpoint():
@@ -117,3 +119,34 @@ def test_predict_rejects_invalid_inputs():
             },
         )
         assert bad_fuel.status_code == 422
+
+
+def test_predict_valid_and_invalid_model_combinations():
+    with TestClient(app) as client:
+        valid_combo = client.post(
+            "/predict",
+            json={
+                "brand": "Toyota",
+                "model": "Prius",
+                "year": 2018,
+                "mileage_km": 85000,
+                "fuel_type": "Hybrid",
+                "transmission": "Automatic",
+            },
+        )
+        assert valid_combo.status_code == 200
+        assert valid_combo.json()["predicted_price_pkr"] > 1_000_000
+
+        invalid_combo = client.post(
+            "/predict",
+            json={
+                "brand": "Toyota",
+                "model": "Prius",
+                "year": 2018,
+                "mileage_km": 85000,
+                "fuel_type": "Petrol",
+                "transmission": "Manual",
+            },
+        )
+        assert invalid_combo.status_code == 422
+        assert "not available for Toyota Prius" in invalid_combo.json()["detail"]

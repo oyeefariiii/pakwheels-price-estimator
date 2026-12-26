@@ -150,6 +150,55 @@ def evaluate_regression(y_true: pd.Series, y_pred: np.ndarray) -> dict[str, floa
     }
 
 
+def extract_valid_combinations(
+    df: pd.DataFrame,
+    valid_brands: list[str],
+    models_by_brand: dict[str, list[str]],
+    fuel_order: list[str],
+    transmission_order: list[str],
+    min_count: int = 3,
+) -> dict[str, dict[str, list[dict[str, str]]]]:
+    """Build valid (fuel_type, transmission) pairs per brand and model from cleaned data."""
+    fuel_rank = {item: idx for idx, item in enumerate(fuel_order)}
+    trans_rank = {item: idx for idx, item in enumerate(transmission_order)}
+    combinations: dict[str, dict[str, list[dict[str, str]]]] = {}
+
+    for brand in valid_brands:
+        brand_combos: dict[str, list[dict[str, str]]] = {}
+        for model_name in models_by_brand.get(brand, []):
+            subset = df[(df["brand"] == brand) & (df["model"] == model_name)].dropna(
+                subset=["fuel_type", "transmission"]
+            )
+            counts = subset.groupby(["fuel_type", "transmission"]).size()
+            kept = counts[counts >= min_count]
+            # Rare models may have < 3 listings per pair; fall back to observed pairs so none are empty.
+            if kept.empty:
+                kept = counts
+
+            pairs = [
+                {"fuel_type": str(fuel), "transmission": str(trans)}
+                for fuel, trans in kept.index
+            ]
+            if not pairs:
+                fallback_trans = str(
+                    df.loc[(df["brand"] == brand) & (df["model"] == model_name), "transmission"]
+                    .dropna()
+                    .mode()
+                    .iloc[0]
+                )
+                pairs = [{"fuel_type": fuel_order[0], "transmission": fallback_trans}]
+
+            pairs.sort(
+                key=lambda p: (
+                    fuel_rank.get(p["fuel_type"], 999),
+                    trans_rank.get(p["transmission"], 999),
+                )
+            )
+            brand_combos[model_name] = pairs
+        combinations[brand] = brand_combos
+    return combinations
+
+
 def extract_options(df: pd.DataFrame) -> dict:
     """Build clean dropdown options (brands, models per brand, fuels, transmissions)."""
     brand_counts = df["brand"].value_counts()
@@ -164,12 +213,16 @@ def extract_options(df: pd.DataFrame) -> dict:
 
     fuel_types = df["fuel_type"].dropna().value_counts().index.tolist()
     transmissions = df["transmission"].dropna().value_counts().index.tolist()
+    valid_combinations = extract_valid_combinations(
+        df, valid_brands, models_by_brand, fuel_types, transmissions
+    )
 
     return {
         "brands": valid_brands,
         "models_by_brand": models_by_brand,
         "fuel_types": fuel_types,
         "transmissions": transmissions,
+        "valid_combinations": valid_combinations,
         "year_min": int(df["year"].min()),
         "year_max": int(df["year"].max()),
         "mileage_min": 0,
