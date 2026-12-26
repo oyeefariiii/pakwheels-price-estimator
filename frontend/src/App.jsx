@@ -233,10 +233,10 @@ export default function App() {
         <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
           <div>
             <p className="text-xs font-semibold uppercase tracking-widest text-emerald-600 dark:text-emerald-400">
-              Used-Car Price Estimator
+              PakWheels Market Valuation
             </p>
             <h1 className="text-lg font-bold tracking-tight text-zinc-950 sm:text-xl dark:text-white">
-              Fair Price
+              Used-Car Price Estimator
             </h1>
           </div>
 
